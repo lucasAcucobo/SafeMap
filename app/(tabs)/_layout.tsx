@@ -45,6 +45,14 @@ export default function TabLayout() {
           ),
         }}
       />
+      {/* ... otras pestañas ... */}
+      <Tabs.Screen
+        name="map"
+        options={{
+          title: 'Mapa',
+          tabBarIcon: ({ color }) => <IconSymbol name="map" color={color} />,
+        }}
+      />
     </Tabs>
   );
 }
