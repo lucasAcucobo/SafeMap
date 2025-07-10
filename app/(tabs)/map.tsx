@@ -26,7 +26,7 @@ export default function MapScreen() {
 
 const styles = StyleSheet.create({
   container: {
-    flex: 1, // el gogo es churri
+    flex: 1, // el gogo es churri, el lucas es un crack
   },
   map: {
     width: '100%',
