@@ -5,13 +5,13 @@ import MapView, { Marker } from 'react-native-maps';
 export default function MapScreen() {
   return (
     <View style={styles.container}>
-      <MapView 
+      <MapView
         style={styles.map}
         initialRegion={{
-          latitude: 37.78825,
-          longitude: -122.4324,
-          latitudeDelta: 0.0922,
-          longitudeDelta: 0.0421,
+          latitude: 37.78825, // Ubicacion variable (ver API)
+          longitude: -122.4324, // Ubicacion variable (ver API)
+          latitudeDelta: 0.0922, // Ubicacion variable (ver API)
+          longitudeDelta: 0.0421, // Ubicacion variable (ver API)
         }}
       >
         <Marker
